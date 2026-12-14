@@ -1,7 +1,7 @@
 ## BAN 5003 Final Project: Movie Runtime, Audience Sentiment, and Cast/Directors That Buck the Trend
 
 **BAN 5003: Data Management and Analytics Integration**  
-Timothy Mackay
+SudoAxolotl
 
 This repo holds all the SQL queries, Python notebook code, output tables, charts, and AI prompt logs for my BAN 5003 Movies project. Starting from the raw MovieLens and TMDB files (`9,082` movies and `99,810` user ratings), the workflow narrows down to **3,455** regular-length movies (`60–210` minutes) that have at least `5` user reviews. From there, the notebook checks how movie runtime and genre relate to audience ratings, and finds which directors and top actors consistently "buck the trend" by beating the average score expected for their runtime and genre.
 
@@ -12,7 +12,7 @@ Clone the repo, set up a Python virtual environment, and install the exact packa
 
 ```bash
 git clone https://github.com
-cd mackay_tim_ban5003_sem_project_movies
+cd ban5003_sem_project_movies
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
